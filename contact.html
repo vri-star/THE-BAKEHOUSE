@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | The Bakehouse</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html"><img src="images/THE BAKEHOUSE.png" alt="The Bakehouse logo" height="100"></a>
+            <button type="button" id="menubutton">Menu</button>
+            <ul id="menulist">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <button type="button" id="themebutton">Dark mode</button>
+        </nav>
+    </header>
+    <main>
+        <section class="container">
+            <h1>Contact Us</h1>
+            <p><a href="tel:[TO REPLACE]" class="cta">Call Us</a> <a href="https://wa.me/[TO REPLACE]" class="cta">Order on WhatsApp</a></p>
+            <h2>Opening Hours</h2>
+            <p>11:00 AM to 8:00 PM. Days open: [TO REPLACE]</p>
+            <p><a href="https://www.google.com/maps/search/The+Bakehouse+Sigra+Varanasi">Find us on Google Maps</a></p>
+            <h2>Custom Cake Inquiry</h2>
+            <form action="mailto:thebakehouse@gmail.com" id="contact-form">
+                <label for="fullname">Your name</label>
+                <input type="text" id="fullname" name="fullname" class="field" required minlength="2">
+                <label for="phone">Phone number</label>
+                <input type="number" id="phone" name="phone" class="field" required>
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" class="field" required>
+                <label for="flavour">Cake flavour</label>
+                <input type="text" id="flavour" name="flavour" class="field" required>
+                <p>Occasion</p>
+                <label class="choice"><input type="radio" name="occasion" value="Birthday" required> Birthday</label>
+                <label class="choice"><input type="radio" name="occasion" value="Anniversary"> Anniversary</label>
+                <label class="choice"><input type="radio" name="occasion" value="Other"> Other</label>
+                <label for="messagebox">Message</label>
+                <input type="text" id="messagebox" name="message" class="field" maxlength="100">
+                <p id="counter">0 / 100 characters</p>
+                <button type="submit">Send Inquiry</button>
+                <p id="formnote"></p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>The Bakehouse, Sigra, Varanasi. Full address: [TO REPLACE]</p>
+        <p>Email: <a href="mailto:thebakehouse@gmail.com">thebakehouse@gmail.com</a></p>
+        <p><a href="https://www.instagram.com/the_bakehouse">Instagram</a> | <a href="https://www.facebook.com/[TO REPLACE]">Facebook</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

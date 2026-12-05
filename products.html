@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Products | The Bakehouse</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html"><img src="images/THE BAKEHOUSE.png" alt="The Bakehouse logo" height="100"></a>
+            <button type="button" id="menubutton">Menu</button>
+            <ul id="menulist">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html" class="active">Products</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <button type="button" id="themebutton">Dark mode</button>
+        </nav>
+    </header>
+    <main>
+             <main>
+        <section class="container">
+            <h1>Our Menu</h1>
+            <div class="tabs" id="tabbar">
+                <button type="button" data-category="all" class="selected">All</button>
+                <button type="button" data-category="creamcakes">Cream Cakes</button>
+                <button type="button" data-category="cheesecakes">Cheesecakes</button>
+                <button type="button" data-category="jars">Dessert Jars</button>
+                <button type="button" data-category="brownies">Brownies</button>
+            </div>
+            <div class="category" id="creamcakes">
+                <h2>Cream Cakes</h2>
+                <div class="cards">
+                    <article class="card reveal">
+                        <img src="images/Black Forest Cake.jpg" alt="Black Forest Cake with cherries">
+                        <h3><span class="veg"><span class="dot"></span></span>Black Forest Cake (500 gm)</h3>
+                        <p class="desc">A classic delight featuring soft chocolate sponge, fresh whipped cream, rich chocolate shavings and juicy cherries.</p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹579</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Black%20Forest%20Cake" class="cta small">Order Now</a>
+                    </article>
+                    <article class="card reveal">
+                        <img src="images/Buttersoch Cake.jpg" alt="Butterscotch Cake with caramel drip">
+                        <h3><span class="veg"><span class="dot"></span></span>Butterscotch Cake (500 gm)</h3>
+                        <p class="desc">A delicious combination of soft vanilla sponge, smooth whipped cream, crunchy butterscotch praline and rich butterscotch sauce.</p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹579</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Butterscotch%20Cake" class="cta small">Order Now</a>
+                    </article>
+                    <article class="card reveal">
+                        <img src="images/Pineapple Cake  .jpg" alt="Pineapple Cake with fresh pineapple">
+                        <h3><span class="veg"><span class="dot"></span></span>Pineapple Cake (500 gm)</h3>
+                        <p class="desc">A light and refreshing cake made with soft vanilla sponge, fresh whipped cream and delicious pineapple chunks, offering a delightful fruity taste.</p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹579</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Pineapple%20Cake" class="cta small">Order Now</a>
+                    </article>
+                </div>
+            </div>
+            <div class="category" id="cheesecakes">
+                <h2>Cheesecakes</h2>
+                <div class="cards">
+                    <article class="card reveal">
+                        <img src="images/Blueberry Cheesecake.jpg" alt="Blueberry Cheesecake topped with berries">
+                        <h3><span class="veg"><span class="dot"></span></span>Blueberry Cheesecake (500 gm)</h3>
+                        <p class="desc">A creamy and smooth cheesecake prepared with rich cream cheese, a buttery biscuit base and a delicious blueberry topping.</p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹869</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Blueberry%20Cheesecake" class="cta small">Order Now</a>
+                    </article>
+                    <article class="card reveal">
+                        <img src="images/Basque Cheesecake.jpg" alt= "Basque Cheesecake">
+                        <h3><span class="veg"><span class="dot"></span></span>Basque Cheesecake</h3>
+                        <p class="desc">A rich and creamy cheesecake with a beautifully caramelised top and a soft, velvety centre, made with premium cream cheese and fresh cream.</p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹209</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Basque%20Cheesecake" class="cta small">Order Now</a>
+                    </article>
+                    <article class="card reveal">
+                        <img src="images/NewYork Cheesecake.jpg" alt="New York Cheesecake with berry topping">
+                        <h3><span class="veg"><span class="dot"></span></span>New York Cheesecake</h3>
+                        <p class="desc">A classic, rich and smooth cheesecake prepared with premium cream cheese, fresh cream and a buttery biscuit crust for a perfectly balanced taste.</p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹209</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20New%20York%20Cheesecake" class="cta small">Order Now</a>
+                    </article>
+                </div>
+            </div>
+                        <p class="hint">Hover over or tap a product to see its details.</p>
+            <div class="category" id="jars">
+                <h2>Dessert Jars</h2>
+                <div class="cards">
+                    <article class="card reveal">
+                        <img src="images/Choco mud jar.jpg" alt="Choco Mud Jar with chocolate layers">
+                        <h3><span class="veg"><span class="dot"></span></span>Choco Mud Jar</h3>
+                        <p class="desc">A delightful layered dessert featuring moist chocolate cake, rich chocolate ganache and creamy chocolate filling, served in a convenient jar.</p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹179</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Choco%20Mud%20Jar" class="cta small">Order Now</a>
+                    </article>
+                    <article class="card reveal">
+                        <img src="images/Biscoff jar.jpg" alt="Biscoff Cheesecake Jar with a Lotus biscuit">
+                        <h3><span class="veg"><span class="dot"></span></span>Biscoff Cheesecake Jar</h3>
+                        <p class="desc">A delicious layered dessert made with smooth cream cheese filling, crunchy biscuit crumbs and rich Biscoff spread, finished with a delightful Biscoff topping.</p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹249</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Biscoff%20Cheesecake%20Jar" class="cta small">Order Now</a>
+                    </article>
+                    <article class="card reveal">
+                        <img src="images/Funfetti.png" alt="Funfetti Cake Jar">
+                        <h3><span class="veg"><span class="dot"></span></span>Funfetti Cheesecake Jar</h3>
+                        <p class="desc">  A delightful layered dessert featuring soft vanilla sponge, smooth whipped cream and colourful sprinkles, offering a sweet, creamy and festive treat in every bite. </p> 
+   
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹259</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Biscoff%20Cheesecake%20Jar" class="cta small">Order Now</a>
+                    </article>
+                      <article class="card reveal">
+                        <img src="images/redvelvet.png" alt="Red Velvet Cake Jar">
+                        <h3><span class="veg"><span class="dot"></span></span>Red Velvet Cheesecake Jar</h3>
+                        <p class="desc"> A delicious layered dessert featuring soft red velvet sponge, smooth and creamy frosting, and rich cream cheese filling, offering a perfect balance of sweetness and indulgence.   </p> 
+   
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹239</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Biscoff%20Cheesecake%20Jar" class="cta small">Order Now</a>
+                    </article>
+                </div>
+            </div>
+            <div class="category" id="brownies">
+                <h2>Brownies and Lava Cakes</h2>
+                <div class="cards">
+                    <article class="card reveal">
+                        <img src="images/Walnut Brownie.jpg" alt="Walnut Brownies with chocolate drizzle">
+                        <h3><span class="veg"><span class="dot"></span></span>Walnut Brownie</h3>
+                        <p class="desc">A rich, fudgy and indulgent chocolate brownie prepared with premium chocolate, cocoa and crunchy walnut pieces for a perfect bite.</p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹129</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Walnut%20Brownie" class="cta small">Order Now</a>
+                    </article>
+                    <article class="card reveal">
+                        <img src="images/oreo brownie.png" alt="Oreo Brownie">
+                        <h3><span class="veg"><span class="dot"></span></span>Oreo Brownie</h3>
+                        <p class="desc">A rich and fudgy chocolate brownie prepared with premium chocolate, cocoa and crunchy Oreo cookie pieces, offering a delightful combination of deep chocolate flavour and cookies-and-cream goodness. </p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹139</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Walnut%20Brownie" class="cta small">Order Now</a>
+                    </article>
+                    <article class="card reveal">
+                        <img src="images/Choco lava cake.jpg" alt="Choco Lava Cake with molten centre">
+                        <h3><span class="veg"><span class="dot"></span></span>Choco Lava Cake</h3>
+                        <p class="desc">A warm and decadent chocolate cake featuring a soft outer layer and a rich, gooey molten chocolate centre, perfect for chocolate lovers.</p>
+                        <p class="eggless">100% Eggless</p>
+                        <p class="price">₹109</p>
+                        <a href="https://wa.me/[TO REPLACE]?text=I%20want%20to%20order%20Choco%20Lava%20Cake" class="cta small">Order Now</a>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+    </main>
+    <a href="https://wa.me/[TO REPLACE]" class="cta sticky-cta">Order on WhatsApp</a>
+    <footer>
+        <p>The Bakehouse, Sigra, Varanasi. Full address: [TO REPLACE]</p>
+        <p>Email: <a href="mailto:thebakehouse@gmail.com">thebakehouse@gmail.com</a></p>
+        <p><a href="https://www.instagram.com/the_bakehouse">Instagram</a> | <a href="https://www.facebook.com/[TO REPLACE]">Facebook</a></p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
